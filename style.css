@@ -1,0 +1,38 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #ff6a00, #ee0979, #7f00ff, #00c6ff), #000;
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #0ff;
+  font-family: 'Courier New', monospace;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  text-align: center;
+}
+
+#clock {
+  font-size: 4rem;
+  padding: 20px 40px;
+  border: 2px solid #0ff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+  margin-bottom: 15px;
+  background:#ff6a00, #00c6ff, #0ff, #7f00ff, #ee0979;
+}
+
+#date {
+  font-size: 1.5rem;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff;
+}
